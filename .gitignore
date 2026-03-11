@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg-info/
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Environment files
+.env
+
+# Model/data artifacts
+*.h5
+*.pt
+*.pth
+*.ckpt
+*.onnx
+
+# OS/Editor
+.DS_Store
+Thumbs.db
+.vscode/
